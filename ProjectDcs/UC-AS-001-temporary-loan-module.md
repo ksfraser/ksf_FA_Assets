@@ -1,6 +1,6 @@
 # UC-AS-001 — Temporary Loan module
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000037
+@BABOK Related: UC-AS-001, UAT--AS-001
 Status: Imported (new / open) — needs review
 Module: ksf_FA_Assets
 Imported as: Use Case (Mantis type: IDEA)
